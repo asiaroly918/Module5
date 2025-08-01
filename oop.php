@@ -52,6 +52,7 @@ class Member {
         return $this->$name;
     }
 }
+
        // Create 2 books
 $book1 = new Book("The Great Gatsby", 5);
 $book2 = new Book("To Kill a Mockingbird", 3);
